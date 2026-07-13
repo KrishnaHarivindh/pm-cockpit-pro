@@ -1,0 +1,28 @@
+html {
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(31, 58, 138, 0.08), transparent 32rem),
+    linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.pm-dark body {
+  background:
+    radial-gradient(circle at top left, rgba(45, 212, 191, 0.08), transparent 32rem),
+    linear-gradient(180deg, #0f172a 0%, #111827 100%);
+}
+
+.view-surface {
+  backdrop-filter: blur(16px);
+}
